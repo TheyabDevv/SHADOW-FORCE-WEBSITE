@@ -1,0 +1,6 @@
+{
+  "name": "SHADOW FORCE — Classified Intelligence System",
+  "description": "Covert intelligence operations platform for DEEP TOWN featuring mission briefings, tactical map, investigation dossiers, and audio intelligence archive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
